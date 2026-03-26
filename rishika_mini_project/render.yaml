@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: rishika-portfolio
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn server:app
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: DATABASE_PATH
+        value: /var/data/portfolio.db
+    disk:
+      name: portfolio-data
+      mountPath: /var/data
+      sizeGB: 1

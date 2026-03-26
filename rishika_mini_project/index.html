@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishika Rajesh | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ==================== NAVBAR ==================== -->
+<header class="navbar">
+    <div class="nav-brand">RISHIKA</div>
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#certificates">AWARDS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ==================== HERO SECTION ==================== -->
+<section id="home" class="hero">
+    <div class="hero-content reveal">
+        <h1 class="hero-title">Hello, I'm Rishika</h1>
+        <p class="hero-subtitle">Creative CS student building clean web experiences.</p>
+
+        <div class="hero-actions">
+            <a href="#about" class="btn primary-btn">About Me</a>
+            <a href="#contact" class="btn secondary-btn">Hire Me</a>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== ABOUT SECTION ==================== -->
+<section id="about" class="section reveal">
+    <h2 class="section-title">ABOUT ME</h2>
+    <p class="about-content">
+        I am a passionate Computer Science student with expertise in web development, AI, and design. 
+        I love creating beautiful, functional websites that solve real-world problems. 
+        Currently exploring full-stack development and machine learning technologies.
+    </p>
+</section>
+
+<!-- ==================== SKILLS SECTION ==================== -->
+<section id="skills" class="section reveal">
+    <h2 class="section-title">SKILLS</h2>
+
+    <div class="skills-grid">
+        <div class="skill-card">
+            <div style="font-size: 2.5rem; margin-bottom: 10px;">💻</div>
+            <strong>Web Development</strong><br>
+            HTML, CSS, JavaScript, React
+        </div>
+        <div class="skill-card">
+            <div style="font-size: 2.5rem; margin-bottom: 10px;">⚙️</div>
+            <strong>Programming</strong><br>
+            Python, C++, Java
+        </div>
+        <div class="skill-card">
+            <div style="font-size: 2.5rem; margin-bottom: 10px;">🎨</div>
+            <strong>Design</strong><br>
+            Figma, UI/UX, Adobe XD
+        </div>
+        <div class="skill-card">
+            <div style="font-size: 2.5rem; margin-bottom: 10px;">🤖</div>
+            <strong>AI & ML</strong><br>
+            TensorFlow, Machine Learning
+        </div>
+        <div class="skill-card">
+            <div style="font-size: 2.5rem; margin-bottom: 10px;">📱</div>
+            <strong>Responsive Design</strong><br>
+            Mobile-First Approach
+        </div>
+        <div class="skill-card">
+            <div style="font-size: 2.5rem; margin-bottom: 10px;">🔧</div>
+            <strong>Tools & Tech</strong><br>
+            Git, VS Code, Firebase
+        </div>
+    </div>
+</section>
+
+<!-- ==================== CERTIFICATES SECTION ==================== -->
+<section id="certificates" class="section reveal">
+    <h2 class="section-title">AWARDS & CERTIFICATES</h2>
+
+    <div class="cert-gallery">
+        <img src="images/github.jpeg" alt="Certificate 1" onclick="openCert(this.src)">
+        <img src="images/WhatsApp Image 2026-02-13 at 10.51.52 AM.jpeg" alt="Certificate 2" onclick="openCert(this.src)">
+        <img src="images/WhatsApp Image 2026-02-13 at 10.52.07 AM.jpeg" alt="Certificate 3" onclick="openCert(this.src)">
+        <img src="images/WhatsApp Image 2026-02-13 at 9.52.43 AM (1).jpeg" alt="Certificate 1" onclick="openCert(this.src)"> 
+       <img src="images/WhatsApp Image 2026-02-13 at 9.52.43 AM.jpeg" alt="Certificate 1" onclick="openCert(this.src)"> 
+    </div>
+
+
+</section>
+
+<!-- ==================== POPUP ==================== -->
+<div id="certPopup" class="popup">
+    <span onclick="closeCert()">✕</span>
+    <img id="popupImg" alt="Certificate Preview">
+</div>
+
+<!-- ==================== CONTACT SECTION ==================== -->
+<section id="contact" class="section reveal">
+    <h2 class="section-title">GET IN TOUCH</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">SEND MESSAGE</button>
+    </form>
+</section>
+
+<!-- ==================== SUCCESS MESSAGE ==================== -->
+<div id="successPopup" class="success">
+    <div>✓ Message sent successfully!</div>
+    <div style="font-size: 0.8rem; margin-top: 10px;">Thank you for reaching out 🎉</div>
+</div>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>ABOUT</h3>
+            <p style="font-size: 0.95rem;">Computer Science student passionate about web development and design.</p>
+        </div>
+        <div class="footer-section">
+            <h3>QUICK LINKS</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>CONNECT</h3>
+            <div class="footer-social">
+                <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://twitter.com" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="mailto:your.email@example.com" title="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <p>&copy; 2026 Rishika Rajesh. All rights reserved. | Crafted with <span style="color: #ff7ab8;">♥</span> by Rishika</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
